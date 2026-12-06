@@ -1,6 +1,6 @@
 # Behave — Governed Agentic AI Incident Resolution & Autonomous Remediation Platform
 
-> **Autonomous multi-agent incident investigation, stack-to-source correlation, file-verified patch synthesis, and Zero-Trust Tool Gateway execution with deterministic human-in-the-loop governance.**
+> **Governed Agentic AI incident resolution & SRE platform built on Azure AI Foundry, FastAPI, and React 19 — featuring 14 specialist agents, 13 read-only tools, 4 human-in-the-loop gates, and a Zero-Trust Tool Gateway for verified recovery.**
 
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%E2%80%933.14-3776AB?style=for-the-badge&logo=python&logoColor=white)](backend/requirements.txt)
 [![FastAPI](https://img.shields.io/badge/FastAPI-REST_%2Fapi%2Fv1-009688?style=for-the-badge&logo=fastapi&logoColor=white)](backend/app.py)
@@ -277,4 +277,16 @@ Designed, architected, and developed by **K S Rakul** ([@KSRAKUL](https://github
 
 ---
 
-<sub>**Keywords:** `agentic-ai` `ai-agents` `multi-agent` `agent-orchestration` `agentic-workflow` `autonomous-agents` `human-in-the-loop` `azure-ai-foundry` `azure-openai` `rag` `ai-governance` `zero-trust` `incident-management` `root-cause-analysis` `aiops` `sre` `self-healing` `opentelemetry` `fastapi` `react`</sub>
+## 9. Topics & Technical Keywords
+
+### Agentic AI & Multi-Agent Architecture
+- `agentic-ai` · `ai-agents` · `multi-agent` · `agent-orchestration` · `agentic-workflow` · `autonomous-agents` · `human-in-the-loop`
+
+### Azure AI, Memory & Governance
+- `azure-ai-foundry` · `azure-openai` · `rag` · `ai-governance` · `zero-trust`
+
+### Incident Resolution, SRE & Observability
+- `incident-management` · `root-cause-analysis` · `aiops` · `sre` · `self-healing` · `opentelemetry`
+
+### Core Stack
+- `fastapi` · `react`
