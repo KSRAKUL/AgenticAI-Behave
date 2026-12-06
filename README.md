@@ -9,7 +9,7 @@
 [![Zero-Trust Gateway](https://img.shields.io/badge/Execution-Zero--Trust_Tool_Gateway-16A34A?style=for-the-badge)](backend/tool_gateway.py)
 [![Tests](https://img.shields.io/badge/Test_Suite-206_Automated_Tests-1192E8?style=for-the-badge)](#testing--verification)
 
-**Behave** is an end-to-end **Application Managed Services (AMS) & Site Reliability Engineering (SRE)** platform designed and built independently by **K S Rakul ([@KSRAKUL](https://github.com/KSRAKUL))**.
+**Behave** is an end-to-end **Application Managed Services (AMS) & Site Reliability Engineering (SRE)** platform designed and built by **K S Rakul ([@KSRAKUL](https://github.com/KSRAKUL))**.
 
 It bridges the operational gap between **alert detection** and **verified production recovery**. Rather than relying on unconstrained chat assistants that hallucinate fixes or brittle static runbooks, Behave orchestrates **14 specialized AI agents** across **four human-in-the-loop (HITL) governance gates**—isolating AI reasoning (strictly read-only, sandboxed, schema-validated) from state-mutating execution (enforced by a cryptographic **Tool Gateway** with **Separation of Duties**).
 
