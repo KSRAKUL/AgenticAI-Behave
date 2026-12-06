@@ -8,6 +8,7 @@
 [![Azure AI Foundry](https://img.shields.io/badge/Azure_AI_Foundry-14_Versioned_Agents-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](backend/foundry_agents.py)
 [![Zero-Trust Gateway](https://img.shields.io/badge/Execution-Zero--Trust_Tool_Gateway-16A34A?style=for-the-badge)](backend/tool_gateway.py)
 [![Tests](https://img.shields.io/badge/Test_Suite-206_Automated_Tests-1192E8?style=for-the-badge)](#testing--verification)
+[![License](https://img.shields.io/badge/License-All_Rights_Reserved-B91C1C?style=for-the-badge)](LICENSE)
 
 **Behave** is an end-to-end **Application Managed Services (AMS) & Site Reliability Engineering (SRE)** platform designed and built by **K S Rakul ([@KSRAKUL](https://github.com/KSRAKUL))**.
 
@@ -271,13 +272,35 @@ RUN_LIVE_FOUNDRY=1 .venv/bin/python -m pytest backend/tests/test_live_foundry.py
 
 ---
 
-## 8. Author & Maintainer
+## 8. Systems Architect & Lead Developer
 
-Designed, architected, and developed by **K S Rakul** ([@KSRAKUL](https://github.com/KSRAKUL) · `ksrakul@gmail.com`).
+**K S Rakul** ([@KSRAKUL](https://github.com/KSRAKUL) · `ksrakul@gmail.com`)  
+*Principal Systems Architect & Full-Stack AI Engineer*
+
+Solely architected and engineered across the full stack:
+- **Multi-Agent Orchestration & AI Runtime**: 14-agent Azure AI Foundry architecture, two-tier model routing, strict Pydantic JSON contracts, and deterministic `SimulatedBrain` fallback.
+- **Zero-Trust Security & Governance Engine**: 4-gate HITL state machine, Separation of Duties, SHA-256 Tool Gateway admission control, secret redaction, and in-memory ZIP safety controls.
+- **Backend & Cloud Infrastructure**: FastAPI REST control plane (`/api/v1`), SQLAlchemy persistence, Azure AI Search RAG indexing, OpenTelemetry GenAI spans, and passwordless GitHub OIDC + Azure Container Apps deployment.
+- **Frontend Command Plane**: React 19 + TypeScript SPA, XY Flow service topology, Recharts observability views, and ReportLab PDF reporting.
 
 ---
 
-## 9. Topics & Technical Keywords
+## 9. Copyright, License & Access
+
+**Copyright © 2026 K S Rakul ([@KSRAKUL](https://github.com/KSRAKUL)). All Rights Reserved.**
+
+This repository is published under a **Proprietary / Source-Available** notice (see [`LICENSE`](LICENSE)):
+- Public visibility is provided for **technical review, architectural exploration, and portfolio demonstration**.
+- **Copying, redistribution, commercial deployment, or derivative production use is not permitted** without prior written permission from the copyright holder.
+
+### Want Access or Collaboration?
+If you would like **access to run, evaluate, integrate, or collaborate on this project**, connect with me directly to share access and discuss permissions:
+- **GitHub:** [@KSRAKUL](https://github.com/KSRAKUL)
+- **Email:** `ksrakul@gmail.com`
+
+---
+
+## 10. Topics & Technical Keywords
 
 ### Agentic AI & Multi-Agent Architecture
 - `agentic-ai` · `ai-agents` · `multi-agent` · `agent-orchestration` · `agentic-workflow` · `autonomous-agents` · `human-in-the-loop`
